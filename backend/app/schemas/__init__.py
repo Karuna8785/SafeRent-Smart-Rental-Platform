@@ -1,0 +1,1 @@
+# SafeRent Pydantic Schemas
