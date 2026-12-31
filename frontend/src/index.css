@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FBF7EF;
+    color: #12372A;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* FullCalendar SafeRent Theme Overrides */
+.fc .fc-toolbar-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #12372A;
+}
+
+.fc .fc-button-primary {
+  background-color: #12372A;
+  border-color: #12372A;
+}
+
+.fc .fc-button-primary:hover {
+  background-color: #436850;
+  border-color: #436850;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+  background-color: rgba(233, 180, 76, 0.14);
+}
